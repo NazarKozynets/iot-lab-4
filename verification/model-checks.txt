@@ -1,0 +1,33 @@
+PASS 22 unique device names
+PASS 14 links and valid device endpoints
+PASS Warehouse powered
+PASS Warehouse IOS matches exported config
+PASS CSP powered
+PASS CSP IOS matches exported config
+PASS ISP powered
+PASS ISP IOS matches exported config
+PASS Warehouse native SSH key present
+PASS WH Gateway WPA2 AES and shared SSID/key
+PASS WH Laptop WPA2 AES and shared SSID/key
+PASS WH Laptop DHCP enabled
+PASS MD WPA2 AES and shared SSID/key
+PASS MD DHCP enabled
+PASS TS WPA2 AES and shared SSID/key
+PASS TS DHCP enabled
+PASS Directed Light WPA2 AES and shared SSID/key
+PASS Directed Light DHCP enabled
+PASS CAM WPA2 AES and shared SSID/key
+PASS CAM DHCP enabled
+PASS Siren WPA2 AES and shared SSID/key
+PASS Siren DHCP enabled
+PASS Garage Door WPA2 AES and shared SSID/key
+PASS Garage Door DHCP enabled
+PASS Cloud web HTTP off HTTPS on
+PASS IoT registration server enabled
+PASS Five enabled conditions including variant 3
+PASS MD embedded source matches file
+PASS TS embedded source matches file
+PASS Siren embedded source matches file
+PASS Container decrypts and XML parses
+
+Static model verification only. No native Packet Tracer traffic simulation was run.

@@ -1,0 +1,5 @@
+! Виконати в привілейованій CLI після завантаження конфігурації.
+configure terminal
+crypto key generate rsa general-keys modulus 1024
+end
+copy running-config startup-config

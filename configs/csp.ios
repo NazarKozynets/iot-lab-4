@@ -1,0 +1,15 @@
+hostname CSP
+interface GigabitEthernet0/0
+ description Cloud service LAN
+ ip address 209.165.201.254 255.255.255.0
+ ip access-group 110 out
+ no shutdown
+interface GigabitEthernet0/1
+ description ISP transit
+ ip address 192.0.2.2 255.255.255.252
+ no shutdown
+access-list 110 permit ip host 209.165.200.226 host 209.165.201.5
+access-list 110 deny ip any host 209.165.201.5
+access-list 110 permit ip any any
+ip route 0.0.0.0 0.0.0.0 192.0.2.1
+end

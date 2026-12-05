@@ -1,0 +1,27 @@
+{
+	"student": "Козинець Назарій Ігорович",
+	"group": "КС-23",
+	"variant": 3,
+	"wlan": {
+		"ssid": "WhGateway1",
+		"security": "WPA2-PSK/AES",
+		"demoKey": "IoTWh001"
+	},
+	"dhcp": {
+		"server": "192.168.25.1",
+		"pool": "192.168.25.100–149",
+		"dns": "172.18.1.5"
+	},
+	"networks": {
+		"warehouseOffice": "172.18.1.0/24",
+		"warehouseIoTTransit": "10.10.10.0/24",
+		"warehouseWlan": "192.168.25.0/24",
+		"warehouseWan": "209.165.200.224/30",
+		"ispCsp": "192.0.2.0/30",
+		"cloud": "209.165.201.0/24",
+		"external": "198.51.100.0/24"
+	},
+	"registrar": "209.165.201.5",
+	"httpsWeb": "209.165.201.3",
+	"natAddress": "209.165.200.226"
+}

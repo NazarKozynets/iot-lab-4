@@ -1,0 +1,8 @@
+{
+	"name": "iot-lab-4",
+	"version": "1.0.0",
+	"private": true,
+	"scripts": {
+		"test": "node tests/security.test.cjs"
+	}
+}

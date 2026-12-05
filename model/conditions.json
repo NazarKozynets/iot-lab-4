@@ -1,0 +1,151 @@
+[
+	{
+		"name": "LightsOn1",
+		"enabled": true,
+		"lastError": "",
+		"condition": {
+			"type": "logicalGroup",
+			"operator": "and",
+			"conditions": [
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0001",
+					"stateName": "On",
+					"value": "1"
+				}
+			]
+		},
+		"actions": [
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0003",
+				"stateName": "Status",
+				"stateValue": "2"
+			},
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0004",
+				"stateName": "On",
+				"stateValue": "1"
+			}
+		]
+	},
+	{
+		"name": "LightsOn2",
+		"enabled": true,
+		"lastError": "",
+		"condition": {
+			"type": "logicalGroup",
+			"operator": "and",
+			"conditions": [
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0002",
+					"stateName": "On",
+					"value": "1"
+				}
+			]
+		},
+		"actions": [
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0003",
+				"stateName": "Status",
+				"stateValue": "2"
+			},
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0004",
+				"stateName": "On",
+				"stateValue": "1"
+			}
+		]
+	},
+	{
+		"name": "LightsOff",
+		"enabled": true,
+		"lastError": "",
+		"condition": {
+			"type": "logicalGroup",
+			"operator": "and",
+			"conditions": [
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0001",
+					"stateName": "On",
+					"value": "0"
+				},
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0002",
+					"stateName": "On",
+					"value": "0"
+				}
+			]
+		},
+		"actions": [
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0003",
+				"stateName": "Status",
+				"stateValue": "0"
+			},
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0004",
+				"stateName": "On",
+				"stateValue": "0"
+			}
+		]
+	},
+	{
+		"name": "Variant3 Alarm On",
+		"enabled": true,
+		"lastError": "",
+		"condition": {
+			"type": "logicalGroup",
+			"operator": "and",
+			"conditions": [
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0001",
+					"stateName": "On",
+					"value": "1"
+				}
+			]
+		},
+		"actions": [
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0005",
+				"stateName": "On",
+				"stateValue": "1"
+			}
+		]
+	},
+	{
+		"name": "Variant3 Alarm Off",
+		"enabled": true,
+		"lastError": "",
+		"condition": {
+			"type": "logicalGroup",
+			"operator": "and",
+			"conditions": [
+				{
+					"type": "deviceBoolState",
+					"serialNum": "LAB4ABC0001",
+					"stateName": "On",
+					"value": "0"
+				}
+			]
+		},
+		"actions": [
+			{
+				"type": "deviceState",
+				"serialNum": "LAB4ABC0005",
+				"stateName": "On",
+				"stateValue": "0"
+			}
+		]
+	}
+]

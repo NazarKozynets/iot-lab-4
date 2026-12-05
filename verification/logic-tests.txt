@@ -1,0 +1,6 @@
+
+> iot-lab-4@1.0.0 test
+> node tests/security.test.cjs
+
+PASS: 9 ACL decisions; movement, repeated motion, timeout and two-sensor rules.
+This uses a stubbed IoE API. Packet Tracer packet transport and HTTPS are not exercised.

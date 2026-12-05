@@ -1,0 +1,37 @@
+hostname Warehouse
+no ip domain-lookup
+service password-encryption
+enable secret AbcWh001
+username WhAdmin secret AbcLine001
+banner login %Login with valid password%
+banner motd %Authorized Access Only!%
+ip domain-name abc.example
+ip ssh version 2
+interface GigabitEthernet0/0
+ description WAN to ISP
+ ip address 209.165.200.226 255.255.255.252
+ ip nat outside
+ no shutdown
+interface GigabitEthernet0/1
+ description WH Office
+ ip address 172.18.1.1 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/2
+ description WH IoT gateway
+ ip address 10.10.10.1 255.255.255.0
+ ip nat inside
+ ip access-group 10 out
+ no shutdown
+access-list 10 permit host 172.18.1.5
+access-list 10 permit host 209.165.201.5
+access-list 1 permit 10.10.10.0 0.0.0.255
+ip nat inside source list 1 interface GigabitEthernet0/0 overload
+ip route 0.0.0.0 0.0.0.0 209.165.200.225
+line console 0
+ login local
+ exec-timeout 10 0
+line vty 0 4
+ login local
+ transport input ssh
+ exec-timeout 10 0
+end

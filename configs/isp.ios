@@ -1,0 +1,17 @@
+hostname ISP
+interface GigabitEthernet0/0
+ description Warehouse WAN
+ ip address 209.165.200.225 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/1
+ description CSP transit
+ ip address 192.0.2.1 255.255.255.252
+ no shutdown
+interface GigabitEthernet0/2
+ description External network
+ ip address 198.51.100.1 255.255.255.0
+ no shutdown
+ip route 209.165.201.0 255.255.255.0 192.0.2.2
+ip route 172.18.1.0 255.255.255.0 209.165.200.226
+ip route 10.10.10.0 255.255.255.0 209.165.200.226
+end
