@@ -1,0 +1,90 @@
+{
+	"states": [
+		{
+			"label": "motion-on",
+			"time": "2026-12-05T08:27:17.735Z",
+			"MD": "1",
+			"TS": "0",
+			"Directed Light": "2",
+			"CAM": "1",
+			"Siren": "1",
+			"Garage Door": "0"
+		},
+		{
+			"label": "motion-retrigger-12s",
+			"time": "2026-12-05T08:27:27.737Z",
+			"MD": "1",
+			"TS": "0",
+			"Directed Light": "2",
+			"CAM": "1",
+			"Siren": "1",
+			"Garage Door": "0"
+		},
+		{
+			"label": "motion-off-17s",
+			"time": "2026-12-05T08:27:32.740Z",
+			"MD": "0",
+			"TS": "0",
+			"Directed Light": "0",
+			"CAM": "0",
+			"Siren": "0",
+			"Garage Door": "0"
+		},
+		{
+			"label": "trip-on",
+			"time": "2026-12-05T08:27:36.760Z",
+			"MD": "0",
+			"TS": "1",
+			"Directed Light": "2",
+			"CAM": "1",
+			"Siren": "0",
+			"Garage Door": "0"
+		},
+		{
+			"label": "both-off",
+			"time": "2026-12-05T08:27:40.744Z",
+			"MD": "0",
+			"TS": "0",
+			"Directed Light": "0",
+			"CAM": "0",
+			"Siren": "0",
+			"Garage Door": "0"
+		},
+		{
+			"label": "garage-independent",
+			"time": "2026-12-05T08:27:43.737Z",
+			"MD": "0",
+			"TS": "0",
+			"Directed Light": "0",
+			"CAM": "0",
+			"Siren": "0",
+			"Garage Door": "1"
+		},
+		{
+			"label": "finished",
+			"time": "2026-12-05T08:27:45.744Z",
+			"MD": "0",
+			"TS": "0",
+			"Directed Light": "0",
+			"CAM": "0",
+			"Siren": "0",
+			"Garage Door": "0"
+		}
+	],
+	"http": {
+		"PC1HTTP": {
+			"content": "",
+			"responseType": 8,
+			"serverIp": "209.165.201.3",
+			"url": "http://www.abc-cloud.pka"
+		},
+		"PC2": {
+			"content": "",
+			"responseType": 8,
+			"serverIp": "209.165.201.3",
+			"url": "http://www.abc-cloud.pka"
+		}
+	},
+	"started": "2026-12-05T08:27:15.739Z",
+	"complete": true
+}

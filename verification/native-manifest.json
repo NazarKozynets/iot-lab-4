@@ -1,0 +1,9 @@
+{
+	"model": "lab4.pkt",
+	"sha256": "3522a3d212855635b88aa7bfca3d16235a27e3ca66fe3d94ef64a5829671fc65",
+	"packet_tracer": "9.0.1.0858",
+	"date": "2026-12-05",
+	"network_devices": 22,
+	"automatic_power_devices": 2,
+	"wired_links": 14
+}

@@ -30,4 +30,4 @@ PASS TS embedded source matches file
 PASS Siren embedded source matches file
 PASS Container decrypts and XML parses
 
-Static model verification only. No native Packet Tracer traffic simulation was run.
+Initial offline structural verification. Subsequent native Packet Tracer checks are recorded in native-checks.txt.

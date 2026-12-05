@@ -1,0 +1,22 @@
+PASS Native Packet Tracer 9.0.1 saved file decodes: 22 devices, 14 links
+PASS Native scenario: motion-on
+PASS Native scenario: motion-retrigger-12s
+PASS Native scenario: motion-off-17s
+PASS Native scenario: trip-on
+PASS Native scenario: both-off
+PASS Native scenario: garage-independent
+PASS Native scenario: finished
+PASS WH Laptop DNS and Registrar ping: 4/4 replies
+PASS PC1, PC2 and External PC denied access to Registrar
+PASS PC1 denied access to gateway 10.10.10.2 by Warehouse
+PASS PC1 HTTPS returned ABC Warehouse Cloud HTML
+PASS PC2 HTTPS returned ABC Warehouse Cloud HTML (observed before HTTP test)
+PASS PC1 and PC2 HTTP returned no page, responseType 8
+PASS WhAdmin console login and enable secret accepted
+PASS PC2 SSH login reached Warehouse prompt; Telnet session closed
+PASS CSP ACL 110 counters: permit 324, deny 8, other permit 18 at capture
+PASS Warehouse ACL 10 counters: DNS 7, Registrar 104 at first capture
+PASS Saved model reopened in Packet Tracer without format errors
+PASS Native IoT index.php restored and persisted in saved model
+PASS Root Registrar URL login displayed after reopening model
+PASS Six devices online and five enabled rules shown in native web UI
